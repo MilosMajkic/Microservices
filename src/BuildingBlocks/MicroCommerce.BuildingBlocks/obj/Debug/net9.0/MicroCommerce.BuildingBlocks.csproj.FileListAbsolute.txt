@@ -10,3 +10,16 @@ C:\Users\Milos\Desktop\Beleske\micro\src\BuildingBlocks\MicroCommerce.BuildingBl
 C:\Users\Milos\Desktop\Beleske\micro\src\BuildingBlocks\MicroCommerce.BuildingBlocks\obj\Debug\net9.0\refint\MicroCommerce.BuildingBlocks.dll
 C:\Users\Milos\Desktop\Beleske\micro\src\BuildingBlocks\MicroCommerce.BuildingBlocks\obj\Debug\net9.0\MicroCommerce.BuildingBlocks.pdb
 C:\Users\Milos\Desktop\Beleske\micro\src\BuildingBlocks\MicroCommerce.BuildingBlocks\obj\Debug\net9.0\ref\MicroCommerce.BuildingBlocks.dll
+C:\Users\Milos\Desktop\Diplomski\Microservices\src\BuildingBlocks\MicroCommerce.BuildingBlocks\bin\Debug\net9.0\MicroCommerce.BuildingBlocks.deps.json
+C:\Users\Milos\Desktop\Diplomski\Microservices\src\BuildingBlocks\MicroCommerce.BuildingBlocks\bin\Debug\net9.0\MicroCommerce.BuildingBlocks.dll
+C:\Users\Milos\Desktop\Diplomski\Microservices\src\BuildingBlocks\MicroCommerce.BuildingBlocks\bin\Debug\net9.0\MicroCommerce.BuildingBlocks.pdb
+C:\Users\Milos\Desktop\Diplomski\Microservices\src\BuildingBlocks\MicroCommerce.BuildingBlocks\obj\Debug\net9.0\MicroCommerce.BuildingBlocks.csproj.AssemblyReference.cache
+C:\Users\Milos\Desktop\Diplomski\Microservices\src\BuildingBlocks\MicroCommerce.BuildingBlocks\obj\Debug\net9.0\MicroCommerce.BuildingBlocks.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Milos\Desktop\Diplomski\Microservices\src\BuildingBlocks\MicroCommerce.BuildingBlocks\obj\Debug\net9.0\MicroCommerce.BuildingBlocks.AssemblyInfoInputs.cache
+C:\Users\Milos\Desktop\Diplomski\Microservices\src\BuildingBlocks\MicroCommerce.BuildingBlocks\obj\Debug\net9.0\MicroCommerce.BuildingBlocks.AssemblyInfo.cs
+C:\Users\Milos\Desktop\Diplomski\Microservices\src\BuildingBlocks\MicroCommerce.BuildingBlocks\obj\Debug\net9.0\MicroCommerce.BuildingBlocks.csproj.CoreCompileInputs.cache
+C:\Users\Milos\Desktop\Diplomski\Microservices\src\BuildingBlocks\MicroCommerce.BuildingBlocks\obj\Debug\net9.0\MicroCommerce.BuildingBlocks.sourcelink.json
+C:\Users\Milos\Desktop\Diplomski\Microservices\src\BuildingBlocks\MicroCommerce.BuildingBlocks\obj\Debug\net9.0\MicroCommerce.BuildingBlocks.dll
+C:\Users\Milos\Desktop\Diplomski\Microservices\src\BuildingBlocks\MicroCommerce.BuildingBlocks\obj\Debug\net9.0\refint\MicroCommerce.BuildingBlocks.dll
+C:\Users\Milos\Desktop\Diplomski\Microservices\src\BuildingBlocks\MicroCommerce.BuildingBlocks\obj\Debug\net9.0\MicroCommerce.BuildingBlocks.pdb
+C:\Users\Milos\Desktop\Diplomski\Microservices\src\BuildingBlocks\MicroCommerce.BuildingBlocks\obj\Debug\net9.0\ref\MicroCommerce.BuildingBlocks.dll

@@ -5,7 +5,7 @@ Write-Host ""
 
 $stopped = $false
 
-$processes = @("Catalog.API", "Identity.API", "ApiGateway")
+$processes = @("Catalog.API", "Identity.API", "Basket.API", "Order.API", "ApiGateway")
 
 foreach ($processName in $processes) {
     $processes = Get-Process -Name $processName -ErrorAction SilentlyContinue

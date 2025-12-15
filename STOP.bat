@@ -20,6 +20,22 @@ if %errorlevel% == 0 (
     echo Identity Service was not running.
 )
 
+echo Stopping Basket Service...
+taskkill /F /IM Basket.API.exe /T >nul 2>&1
+if %errorlevel% == 0 (
+    echo Basket Service stopped.
+) else (
+    echo Basket Service was not running.
+)
+
+echo Stopping Order Service...
+taskkill /F /IM Order.API.exe /T >nul 2>&1
+if %errorlevel% == 0 (
+    echo Order Service stopped.
+) else (
+    echo Order Service was not running.
+)
+
 echo Stopping API Gateway...
 taskkill /F /IM ApiGateway.exe /T >nul 2>&1
 if %errorlevel% == 0 (

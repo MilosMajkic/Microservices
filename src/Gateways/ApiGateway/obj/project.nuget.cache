@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "BNEMRCO7pgw=",
+  "dgSpecHash": "OUQRxdxHZnM=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Milos\\Desktop\\Beleske\\micro\\src\\Gateways\\ApiGateway\\ApiGateway.csproj",
+  "projectFilePath": "C:\\Users\\Milos\\Desktop\\Diplomski\\Microservices\\src\\Gateways\\ApiGateway\\ApiGateway.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Milos\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.7\\microsoft.aspnetcore.openapi.9.0.7.nupkg.sha512",
     "C:\\Users\\Milos\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",

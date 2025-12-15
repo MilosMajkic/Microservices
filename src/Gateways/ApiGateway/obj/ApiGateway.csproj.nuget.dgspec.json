@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Milos\\Desktop\\Beleske\\micro\\src\\Gateways\\ApiGateway\\ApiGateway.csproj": {}
+    "C:\\Users\\Milos\\Desktop\\Diplomski\\Microservices\\src\\Gateways\\ApiGateway\\ApiGateway.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Milos\\Desktop\\Beleske\\micro\\src\\Gateways\\ApiGateway\\ApiGateway.csproj": {
+    "C:\\Users\\Milos\\Desktop\\Diplomski\\Microservices\\src\\Gateways\\ApiGateway\\ApiGateway.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Milos\\Desktop\\Beleske\\micro\\src\\Gateways\\ApiGateway\\ApiGateway.csproj",
+        "projectUniqueName": "C:\\Users\\Milos\\Desktop\\Diplomski\\Microservices\\src\\Gateways\\ApiGateway\\ApiGateway.csproj",
         "projectName": "ApiGateway",
-        "projectPath": "C:\\Users\\Milos\\Desktop\\Beleske\\micro\\src\\Gateways\\ApiGateway\\ApiGateway.csproj",
+        "projectPath": "C:\\Users\\Milos\\Desktop\\Diplomski\\Microservices\\src\\Gateways\\ApiGateway\\ApiGateway.csproj",
         "packagesPath": "C:\\Users\\Milos\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Milos\\Desktop\\Beleske\\micro\\src\\Gateways\\ApiGateway\\obj\\",
+        "outputPath": "C:\\Users\\Milos\\Desktop\\Diplomski\\Microservices\\src\\Gateways\\ApiGateway\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

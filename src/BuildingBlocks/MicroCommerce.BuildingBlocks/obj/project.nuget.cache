@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "7XQmwlcdXGU=",
+  "dgSpecHash": "+qoeY0YiIeQ=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Milos\\Desktop\\Beleske\\micro\\src\\BuildingBlocks\\MicroCommerce.BuildingBlocks\\MicroCommerce.BuildingBlocks.csproj",
+  "projectFilePath": "C:\\Users\\Milos\\Desktop\\Diplomski\\Microservices\\src\\BuildingBlocks\\MicroCommerce.BuildingBlocks\\MicroCommerce.BuildingBlocks.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Milos\\.nuget\\packages\\microsoft.aspnetcore.http.abstractions\\2.3.0\\microsoft.aspnetcore.http.abstractions.2.3.0.nupkg.sha512",
     "C:\\Users\\Milos\\.nuget\\packages\\microsoft.aspnetcore.http.features\\2.3.0\\microsoft.aspnetcore.http.features.2.3.0.nupkg.sha512",

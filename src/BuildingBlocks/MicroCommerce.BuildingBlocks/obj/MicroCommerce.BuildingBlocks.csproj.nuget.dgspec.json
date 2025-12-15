@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Milos\\Desktop\\Beleske\\micro\\src\\BuildingBlocks\\MicroCommerce.BuildingBlocks\\MicroCommerce.BuildingBlocks.csproj": {}
+    "C:\\Users\\Milos\\Desktop\\Diplomski\\Microservices\\src\\BuildingBlocks\\MicroCommerce.BuildingBlocks\\MicroCommerce.BuildingBlocks.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Milos\\Desktop\\Beleske\\micro\\src\\BuildingBlocks\\MicroCommerce.BuildingBlocks\\MicroCommerce.BuildingBlocks.csproj": {
+    "C:\\Users\\Milos\\Desktop\\Diplomski\\Microservices\\src\\BuildingBlocks\\MicroCommerce.BuildingBlocks\\MicroCommerce.BuildingBlocks.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Milos\\Desktop\\Beleske\\micro\\src\\BuildingBlocks\\MicroCommerce.BuildingBlocks\\MicroCommerce.BuildingBlocks.csproj",
+        "projectUniqueName": "C:\\Users\\Milos\\Desktop\\Diplomski\\Microservices\\src\\BuildingBlocks\\MicroCommerce.BuildingBlocks\\MicroCommerce.BuildingBlocks.csproj",
         "projectName": "MicroCommerce.BuildingBlocks",
-        "projectPath": "C:\\Users\\Milos\\Desktop\\Beleske\\micro\\src\\BuildingBlocks\\MicroCommerce.BuildingBlocks\\MicroCommerce.BuildingBlocks.csproj",
+        "projectPath": "C:\\Users\\Milos\\Desktop\\Diplomski\\Microservices\\src\\BuildingBlocks\\MicroCommerce.BuildingBlocks\\MicroCommerce.BuildingBlocks.csproj",
         "packagesPath": "C:\\Users\\Milos\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Milos\\Desktop\\Beleske\\micro\\src\\BuildingBlocks\\MicroCommerce.BuildingBlocks\\obj\\",
+        "outputPath": "C:\\Users\\Milos\\Desktop\\Diplomski\\Microservices\\src\\BuildingBlocks\\MicroCommerce.BuildingBlocks\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
