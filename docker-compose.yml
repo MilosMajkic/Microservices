@@ -1,0 +1,91 @@
+version: '3.8'
+
+services:
+  # SQL Server za Identity Service
+  sqlserver-identity:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: sqlserver-identity
+    environment:
+      - ACCEPT_EULA=Y
+      - SA_PASSWORD=YourStrong@Passw0rd
+      - MSSQL_PID=Developer
+    ports:
+      - "1433:1433"
+    volumes:
+      - sqlserver-identity-data:/var/opt/mssql
+    networks:
+      - microcommerce-network
+
+  # SQL Server za Catalog Service
+  sqlserver-catalog:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: sqlserver-catalog
+    environment:
+      - ACCEPT_EULA=Y
+      - SA_PASSWORD=YourStrong@Passw0rd
+      - MSSQL_PID=Developer
+    ports:
+      - "1434:1433"
+    volumes:
+      - sqlserver-catalog-data:/var/opt/mssql
+    networks:
+      - microcommerce-network
+
+  # SQL Server za Order Service
+  sqlserver-ordering:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: sqlserver-ordering
+    environment:
+      - ACCEPT_EULA=Y
+      - SA_PASSWORD=YourStrong@Passw0rd
+      - MSSQL_PID=Developer
+    ports:
+      - "1435:1433"
+    volumes:
+      - sqlserver-ordering-data:/var/opt/mssql
+    networks:
+      - microcommerce-network
+
+  # Redis za Basket Service
+  redis:
+    image: redis:7-alpine
+    container_name: redis-basket
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+    networks:
+      - microcommerce-network
+    command: redis-server --appendonly yes
+
+  # RabbitMQ za Message Broker
+  rabbitmq:
+    image: rabbitmq:3-management-alpine
+    container_name: rabbitmq
+    environment:
+      - RABBITMQ_DEFAULT_USER=admin
+      - RABBITMQ_DEFAULT_PASS=admin123
+    ports:
+      - "5672:5672"   # AMQP port
+      - "15672:15672" # Management UI
+    volumes:
+      - rabbitmq-data:/var/lib/rabbitmq
+    networks:
+      - microcommerce-network
+    healthcheck:
+      test: rabbitmq-diagnostics -q ping
+      interval: 30s
+      timeout: 10s
+      retries: 5
+
+volumes:
+  sqlserver-identity-data:
+  sqlserver-catalog-data:
+  sqlserver-ordering-data:
+  redis-data:
+  rabbitmq-data:
+
+networks:
+  microcommerce-network:
+    driver: bridge
+

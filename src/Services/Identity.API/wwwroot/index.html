@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Identity Service - MicroCommerce</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            padding: 40px;
+            max-width: 600px;
+            width: 100%;
+        }
+        
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 2em;
+        }
+        
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 0.9em;
+        }
+        
+        .endpoint {
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+        
+        .method {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 0.9em;
+            margin-right: 10px;
+        }
+        
+        .path {
+            font-family: 'Courier New', monospace;
+            color: #333;
+            font-weight: bold;
+        }
+        
+        .description {
+            color: #666;
+            margin-top: 10px;
+            margin-bottom: 15px;
+        }
+        
+        .example {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+            overflow-x: auto;
+            margin-top: 10px;
+        }
+        
+        .test-button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            margin-top: 10px;
+            transition: background 0.3s;
+        }
+        
+        .test-button:hover {
+            background: #5568d3;
+        }
+        
+        .info {
+            background: #e3f2fd;
+            border-left: 4px solid #2196f3;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 20px;
+            color: #1976d2;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔐 Identity Service</h1>
+        <p class="subtitle">MicroCommerce Authentication API</p>
+        
+        <div class="endpoint">
+            <span class="method">POST</span>
+            <span class="path">/api/auth/register</span>
+            <p class="description">Register a new user account</p>
+            <div class="example">
+{
+  "email": "user@example.com",
+  "password": "Password123!",
+  "firstName": "John",
+  "lastName": "Doe"
+}
+            </div>
+            <button class="test-button" onclick="testRegister()">Test Register</button>
+        </div>
+        
+        <div class="endpoint">
+            <span class="method">POST</span>
+            <span class="path">/api/auth/login</span>
+            <p class="description">Login and get JWT token</p>
+            <div class="example">
+{
+  "email": "user@example.com",
+  "password": "Password123!"
+}
+            </div>
+            <button class="test-button" onclick="testLogin()">Test Login</button>
+        </div>
+        
+        <div class="info">
+            💡 <strong>Tip:</strong> Use Postman, curl, or JavaScript fetch API to test these endpoints.
+            The response will include a JWT token that you can use for authenticated requests.
+        </div>
+    </div>
+    
+    <script>
+        const API_BASE = window.location.origin;
+        
+        async function testRegister() {
+            const data = {
+                email: `test${Date.now()}@example.com`,
+                password: "Test123!",
+                firstName: "Test",
+                lastName: "User"
+            };
+            
+            try {
+                const response = await fetch(`${API_BASE}/api/auth/register`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(data)
+                });
+                
+                const result = await response.json();
+                alert('Register Response:\n' + JSON.stringify(result, null, 2));
+            } catch (error) {
+                alert('Error: ' + error.message);
+            }
+        }
+        
+        async function testLogin() {
+            const data = {
+                email: "test@example.com",
+                password: "Test123!"
+            };
+            
+            try {
+                const response = await fetch(`${API_BASE}/api/auth/login`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(data)
+                });
+                
+                const result = await response.json();
+                alert('Login Response:\n' + JSON.stringify(result, null, 2));
+            } catch (error) {
+                alert('Error: ' + error.message + '\n\nNote: You may need to register first!');
+            }
+        }
+    </script>
+</body>
+</html>
+
